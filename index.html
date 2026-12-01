@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="vi" data-type="product" data-radius="soft" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SHARETOOL: thuê dụng cụ làm mô hình cho sinh viên</title>
+<meta name="description" content="Thuê dao rọc, tấm lót cắt, thước, súng keo, bút kim theo lượt 3 ngày. Món lẻ từ 10.000đ một lượt 3 ngày, combo từ 27.000đ một lượt, nhận ở sảnh ký túc xá TP.HCM.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SHARETOOL: thuê dụng cụ làm mô hình cho sinh viên">
+<meta property="og:description" content="Không cần mua cả bộ. Món lẻ từ 10.000đ một lượt 3 ngày, combo từ 27.000đ một lượt.">
+<meta property="og:image" content="img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#e5e1d8">
+<!-- <link rel="canonical" href="https://[tên miền của SHARETOOL]/"> : thêm khi có tên miền -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="product">
+<link rel="stylesheet" href="fonts/archivo.css">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #e5e1d8; --p-surface: #dad5ca; --p-ink: #2a1d17; --p-muted: #65564c;
+  --p-accent: #456f3a; --p-accent-ink: #ffffff; --p-action: #456f3a; --p-action-ink: #ffffff;
+  --p-inv-bg: #2a1d17; --p-inv-surface: #352822; --p-inv-ink: #e5e1d8; --p-inv-muted: #9e968e;
+  --p-inv-accent: #e5e1d8; --p-inv-accent-ink: #2a1d17; --p-inv-action: #e5e1d8; --p-inv-action-ink: #2a1d17;
+  --font-display: "Archivo", system-ui, sans-serif;
+  --font-text: "Archivo", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.025em;
+  --display-tracking-xl: -0.035em;
+  --display-stretch: 110%;
+  --ly-scale: 0.9;
+}
+
+  /* ảnh các bước là ảnh dọc: đặt gọn bên phải khung, chữ nằm bên trái */
+  #cach-thue[data-moment].is-live .mo-ph__stage { background: #fbfaf6; }
+  #cach-thue[data-moment].is-live .mo-ph__stage > .mo-ph__pic { background: radial-gradient(120% 90% at 80% 50%, #fff 0 45%, #f1ede4 100%); }
+  #cach-thue[data-moment].is-live .mo-ph__stage > .mo-ph__pic > img { object-fit: contain; object-position: 88% 50%; padding: 18px 0; }
+  #cach-thue .mo-ph__pic > img { object-fit: contain; background: #fbfaf6; }
+  @media (max-width: 760px) { #cach-thue[data-moment].is-live .mo-ph__stage > .mo-ph__pic > img { object-position: 50% 0; padding: 8px 0 0; height: 62%; } }
+  footer.closing { height: auto !important; min-height: 100svh; }
+  footer.closing > .wrap { grid-template-rows: auto auto !important; }
+  .footer__qr img { width: 120px; height: 120px; border-radius: 12px; background: #fff; padding: 10px; display: block; margin-bottom: 8px; transition: transform .25s ease; }
+  .footer__qr a:hover img { transform: scale(1.05); }
+  .footer__qr p { font-size: var(--t-small); opacity: .8; max-width: 16ch; }
+  .per { font-size: var(--t-small); opacity: .65; white-space: nowrap; }
+  .combo-card__price small { font-size: var(--t-small); opacity: .65; }
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/photo-chapters/moment.js">
+<style>
+  /* trang bìa: ảnh màu nước bên phải, sáng dần thành nền trắng bên trái */
+  .st-hero { position: relative; overflow: clip; background: #fbfaf6; height: auto !important; min-height: 100svh; display: flex; flex-direction: column; padding-bottom: 0 !important; }
+  .st-hero__bg { position: absolute; inset: 0; z-index: 0; }
+  .st-hero__bg img { position: absolute; right: 0; top: 0; height: 100%; width: 72%; object-fit: cover; object-position: 70% 50%; will-change: transform; }
+  .st-hero__bg::after { content: ""; position: absolute; inset: 0;
+    background: linear-gradient(90deg, #fbfaf6 0%, #fbfaf6 34%, rgb(251 250 246 / .86) 46%, rgb(251 250 246 / .35) 60%, rgb(251 250 246 / 0) 74%); }
+  .st-hero .wrap { position: relative; z-index: 1; flex: 1 0 auto; display: grid; align-content: center; padding-block: var(--s-6) var(--s-7); }
+  .st-hero__text { max-width: 560px; display: grid; gap: var(--s-5); }
+  .st-hero__name { font: 500 var(--t-body)/1 var(--font-text); letter-spacing: .02em; color: var(--action); display: flex; align-items: center; gap: var(--s-2); }
+  .st-hero h1 { font-size: clamp(40px, 5.4vw, 76px); line-height: 1.02; }
+  .st-hero__lead { font-size: var(--t-lead); line-height: 1.5; max-width: 46ch; }
+  .st-hero__facts { display: flex; gap: var(--s-6); flex-wrap: wrap; margin-top: var(--s-3); }
+  .st-hero__facts dd { margin: 0; }
+  .st-hero__facts b { display: block; font: var(--display-weight) 28px/1.1 var(--font-display); letter-spacing: var(--display-tracking); }
+  .st-hero__facts span { color: var(--muted); font-size: var(--t-small); }
+  .st-hero__mq { position: relative; z-index: 1; flex: none; overflow: hidden; border-top: 1px solid var(--line); background: rgb(251 250 246 / .92); padding-block: var(--s-3); }
+  .st-mq__track { display: flex; width: max-content; animation: st-mq 38s linear infinite; }
+  .st-hero__mq:hover .st-mq__track { animation-play-state: paused; }
+  .st-mq__run { display: flex; flex: none; }
+  .st-mq__run span { font: var(--display-weight) 22px/1.2 var(--font-display); white-space: nowrap; padding-inline: 28px; }
+  .st-mq__run span::after { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--action); margin-left: 56px; vertical-align: .2em; }
+  @keyframes st-mq { to { transform: translateX(-50%); } }
+  @media (prefers-reduced-motion: reduce) { .st-mq__track { animation: none; } }
+  @media (max-width: 900px) {
+    .st-hero__bg img { width: 100%; height: 52%; top: auto; bottom: 0; object-position: 60% 40%; }
+    .st-hero__bg::after { background: linear-gradient(180deg, #fbfaf6 0%, #fbfaf6 46%, rgb(251 250 246 / .7) 56%, rgb(251 250 246 / 0) 72%); }
+    .st-hero .wrap { align-content: start; padding-top: var(--s-3); padding-bottom: 44vh; }
+    .st-hero__facts { display: none; }
+    .st-mq__run span { font-size: 17px; padding-inline: 16px; } .st-mq__run span::after { margin-left: 32px; }
+  }
+  /* hiện dần khi cuộn tới */
+  [data-rv] { opacity: 0; transform: translateY(32px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); transition-delay: var(--rv-d, 0s); }
+  [data-rv].is-in { opacity: 1; transform: none; }
+  html:not(.js-rv) [data-rv] { opacity: 1; transform: none; }
+  /* màn chắn chuyển cảnh khi bấm menu */
+  .st-wipe { position: fixed; inset: 0; z-index: 60; pointer-events: none; display: grid; grid-template-columns: repeat(4, 1fr); }
+  .st-wipe i { background: var(--action); transform: scaleY(0); transform-origin: bottom; transition: transform .42s cubic-bezier(.7,0,.3,1); }
+  .st-wipe i:nth-child(2) { transition-delay: .05s; background: #3e6534; } .st-wipe i:nth-child(3) { transition-delay: .1s; } .st-wipe i:nth-child(4) { transition-delay: .15s; background: #3e6534; }
+  .st-wipe.is-on i { transform: scaleY(1); transform-origin: top; }
+  .st-wipe.is-out i { transform: scaleY(0); transform-origin: top; }
+  .st-wipe b { position: fixed; inset: 0; display: grid; place-items: center; color: #fff; font: var(--display-weight) clamp(28px, 4vw, 56px)/1 var(--font-display); letter-spacing: var(--display-tracking); opacity: 0; transition: opacity .25s; }
+  .st-wipe.is-on b { opacity: 1; transition-delay: .3s; }
+  @media (prefers-reduced-motion: reduce) { [data-rv] { opacity: 1; transform: none; } .st-wipe { display: none; } }
+  /* kho dụng cụ */
+  .tool-group h3 { font: 500 var(--t-card)/1.3 var(--font-text); margin-bottom: var(--s-3); padding-bottom: var(--s-3); border-bottom: 2px solid var(--ink); }
+  .tool-group .rows > li { grid-template-columns: 64px minmax(0, 1fr) auto; align-items: center; padding-block: 10px; gap: 2px var(--s-3); }
+  .tool-pic { grid-row: 1 / span 2; width: 64px; height: 64px; padding: 0; border: 1px solid color-mix(in srgb, var(--ink) 14%, transparent); border-radius: 10px; background: #fff; overflow: hidden; cursor: zoom-in; transition: transform .25s ease, box-shadow .25s ease; }
+  .tool-pic img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .tool-pic:hover { transform: scale(1.06); box-shadow: 0 6px 18px rgba(42,29,23,.14); }
+  .tool-pic:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .tool-pic.is-empty { background: color-mix(in srgb, var(--ink) 6%, #fff); cursor: default; }
+  .pic-view { border: 0; padding: 0; border-radius: 16px; background: #fff; max-width: min(92vw, 560px); width: 100%; box-shadow: 0 30px 80px rgba(0,0,0,.3); }
+  .pic-view::backdrop { background: rgba(42,29,23,.55); backdrop-filter: blur(3px); }
+  .pic-view[open] { animation: pic-in .35s cubic-bezier(.2,.8,.2,1); }
+  @keyframes pic-in { from { opacity: 0; transform: scale(.94) translateY(8px); } }
+  .pic-view img { width: 100%; aspect-ratio: 1; object-fit: contain; display: block; }
+  .pic-view figcaption { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 18px 16px; font-weight: 500; }
+  .pic-view button { border: 0; background: none; font: inherit; cursor: pointer; text-decoration: underline; }
+  .tool-group .rows > li:first-child { padding-top: 10px; }
+  .tool-group .rows__name { font-weight: 500; }
+  .tool-group .rows > li > p { font-size: var(--t-small); color: var(--ink); }
+  .tool-group .rows__name, .tool-group .rows > li > p { grid-column: 2; }
+  .tool-pic { grid-column: 1; }
+  .tool-group .rows__value { grid-column: 3; grid-row: 1 / span 2; display: grid; justify-items: end; gap: 6px; }
+  .add { height: 36px; padding: 0 var(--s-3); border: 1px solid var(--ink); border-radius: var(--r-sm); background: transparent; color: var(--ink); font: 500 13px var(--font-text); cursor: pointer; transition: background .2s, color .2s, transform .2s; }
+  .add:hover { background: var(--ink); color: var(--bg); }
+  .add:active { transform: scale(.96); }
+  .add.is-added { background: var(--action); border-color: var(--action); color: #fff; }
+  .add[disabled] { opacity: .45; cursor: not-allowed; background: transparent; color: var(--ink); }
+  .stock { font-size: var(--t-small); white-space: nowrap; }
+  .stock::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 6px; background: var(--action); vertical-align: .08em; }
+  .stock--low::before { background: #b47314; } .stock--out::before { background: #b3261e; }
+  /* combo */
+  .combo-card { display: grid; gap: var(--s-3); align-content: start; min-width: 0; }
+  .combo-card__pic { aspect-ratio: 16 / 10; border-radius: var(--r-lg); overflow: hidden; background: #fbfaf6; border: 1px solid var(--line); }
+  .combo-card__pic img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s cubic-bezier(.2,.7,.2,1); }
+  .combo-card:hover .combo-card__pic img { transform: scale(1.05); }
+  .combo-card__head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s-3); }
+  .combo-card__head h3 { font: 500 var(--t-card)/1.3 var(--font-text); }
+  .combo-card__price { font: var(--display-weight) 26px/1 var(--font-display); white-space: nowrap; }
+  .combo-card__price small { font: 400 13px var(--font-text); color: var(--muted); }
+  .combo-card p { font-size: var(--t-small); }
+  .combo-card__foot { display: flex; justify-content: space-between; align-items: center; gap: var(--s-2) var(--s-3); flex-wrap: wrap; }
+  .combo-card__foot .stock { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; }
+  .combo-card .save { background: var(--action); color: #fff; font-size: 12px; font-weight: 500; border-radius: 999px; padding: 2px 9px; margin-left: 6px; }
+  #combo .grid { row-gap: var(--s-7); }
+  /* câu so sánh giá */
+  #so-sanh .mo-wh__text { font: var(--display-weight) clamp(30px, 4vw, 56px)/1.15 var(--font-display); letter-spacing: var(--display-tracking); max-width: 22ch; }
+  /* đơn thuê */
+  .order { display: grid; gap: var(--s-4); align-content: start; }
+  .order__lines { list-style: none; margin: 0; padding: 0; }
+  .order__lines li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-1) var(--s-4); padding-block: var(--s-3); border-bottom: 1px solid var(--line); }
+  .order__lines li > span:nth-child(2) { font-variant-numeric: tabular-nums; text-align: right; }
+  .order__lines small { grid-column: 1; color: var(--muted); font-size: var(--t-small); }
+  .order__lines .qty { grid-column: 2; display: inline-flex; gap: var(--s-1); justify-self: end; }
+  .order__lines .qty button { width: 32px; height: 32px; border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: var(--bg); color: var(--ink); font: inherit; cursor: pointer; }
+  .order__sum { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-2) var(--s-4); font-variant-numeric: tabular-nums; }
+  .order__sum dd { margin: 0; text-align: right; }
+  .order__total { font: var(--display-weight) var(--t-h3)/1.1 var(--font-display); letter-spacing: var(--display-tracking); }
+  .cart-n { margin-left: 6px; display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 99px; background: #fff; color: var(--action); font-size: 12px; font-weight: 500; transition: transform .3s; }
+  .cart-n.bump { animation: bump .5s; } @keyframes bump { 40% { transform: scale(1.35); } }
+  .cart-n[hidden] { display: none; }
+  #hoi-dap .frame img, #cach-thue img { object-fit: cover; }
+  /* phản hồi: dải thẻ chạy ngang */
+  #phan-hoi { display: flex; flex-direction: column; justify-content: center; }
+  .fb-note { color: var(--muted); font-size: var(--t-small) !important; }
+  .fb-rail { overflow: hidden; padding-block: var(--s-4); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+  .fb-track { display: flex; gap: var(--s-5); width: max-content; animation: st-mq 60s linear infinite; }
+  .fb-rail:hover .fb-track { animation-play-state: paused; }
+  .fb { margin: 0; width: 360px; flex: none; display: grid; gap: var(--s-5); align-content: space-between; padding: var(--s-6); border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--line); transition: transform .4s cubic-bezier(.2,.7,.2,1); }
+  .fb:hover { transform: translateY(-6px) rotate(-.6deg); }
+  .fb blockquote { margin: 0; font: var(--display-weight) 21px/1.4 var(--font-display); letter-spacing: -0.01em; }
+  .fb figcaption { display: flex; gap: var(--s-3); align-items: center; }
+  .fb__av { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--action); color: #fff; font-weight: 500; flex: none; }
+  .fb figcaption b { display: block; font-weight: 500; } .fb figcaption small { color: var(--muted); font-size: var(--t-small); }
+  @media (max-width: 639px) { .fb { width: 280px; padding: var(--s-5); } .fb blockquote { font-size: 18px; } }
+  @media (prefers-reduced-motion: reduce) { .fb-track { animation: none; } .fb-rail { overflow-x: auto; } }
+  /* mỗi phần cao ít nhất một màn hình nhưng được cao hơn khi nội dung dài, không cắt chữ */
+  main > section.section { height: auto !important; min-height: 100svh; }
+  main > section.section > .wrap > .fill { flex: 1 0 auto; min-height: auto; }
+  /* các kiểu hiện ra khi cuộn tới */
+  [data-rv="left"] { transform: translateX(-60px); } [data-rv="right"] { transform: translateX(60px); }
+  [data-rv="zoom"] { transform: scale(.92); }
+  [data-rv="clip"] { transform: none; clip-path: inset(0 100% 0 0); transition: clip-path 1.1s cubic-bezier(.7,0,.2,1), opacity .4s; }
+  [data-rv="clip"].is-in { clip-path: inset(0 0 0 0); }
+  [data-rv="blur"] { transform: translateY(20px); filter: blur(10px); transition: opacity .9s, transform .9s, filter .9s; }
+  [data-rv="blur"].is-in { filter: none; }
+  [data-rv="rise"] { transform: translateY(80px) rotate(1.5deg); }
+  /* các kiểu chuyển cảnh khi bấm menu */
+  .st-iris { position: fixed; inset: 0; z-index: 60; pointer-events: none; background: var(--action); clip-path: circle(0 at var(--x, 50%) var(--y, 50%)); transition: clip-path .55s cubic-bezier(.7,0,.3,1); display: grid; place-items: center; }
+  .st-iris.is-on { clip-path: circle(150% at var(--x, 50%) var(--y, 50%)); }
+  .st-iris b, .st-slice b, .st-curtain b { color: #fff; font: var(--display-weight) clamp(28px, 4vw, 56px)/1 var(--font-display); letter-spacing: var(--display-tracking); opacity: 0; transition: opacity .25s; }
+  .is-on > b { opacity: 1; transition-delay: .28s; }
+  .st-slice { position: fixed; inset: 0; z-index: 60; pointer-events: none; background: #2a1d17; clip-path: polygon(0 0, 0 0, -30% 100%, -30% 100%); transition: clip-path .55s cubic-bezier(.7,0,.3,1); display: grid; place-items: center; }
+  .st-slice.is-on { clip-path: polygon(0 0, 130% 0, 100% 100%, -30% 100%); }
+  .st-slice.is-out { clip-path: polygon(130% 0, 130% 0, 100% 100%, 100% 100%); }
+  .st-curtain { position: fixed; inset: 0; z-index: 60; pointer-events: none; display: grid; place-items: center; }
+  .st-curtain::before, .st-curtain::after { content: ""; position: absolute; top: 0; bottom: 0; width: 50.5%; background: var(--action); transition: transform .5s cubic-bezier(.7,0,.3,1); }
+  .st-curtain::before { left: 0; transform: translateX(-100%); } .st-curtain::after { right: 0; transform: translateX(100%); background: #3e6534; }
+  .st-curtain.is-on::before, .st-curtain.is-on::after { transform: none; }
+  .st-curtain b { position: relative; z-index: 1; }
+  main.is-zoom { transition: transform .45s cubic-bezier(.7,0,.3,1), opacity .45s, filter .45s; transform: scale(.94); opacity: 0; filter: blur(6px); }
+  main.is-zoom-in { transform: scale(1.04); opacity: 0; filter: blur(6px); }
+  main.is-zoom-back { transition: transform .5s cubic-bezier(.2,.7,.2,1), opacity .5s, filter .5s; }
+  @media (prefers-reduced-motion: reduce) { .st-iris, .st-slice, .st-curtain { display: none; } }
+  /* chuyển cảnh: hai dòng nước màu chảy vào từ hai phía, trộn vào nhau rồi chảy tiếp ra ngoài */
+  .st-wc { position: fixed; inset: 0; z-index: 70; pointer-events: none; overflow: hidden; visibility: hidden; }
+  .st-wc.is-on { visibility: visible; }
+  .st-wc__paper { position: absolute; inset: 0; background: #fbfaf6; opacity: 0; }
+  .st-wc.is-on .st-wc__paper { animation: wc-paper 1.6s ease forwards; }
+  .st-wc i { position: absolute; top: -20vh; height: 140vh; width: 150vw; mix-blend-mode: multiply; filter: blur(34px); opacity: .9;
+    background: radial-gradient(ellipse 60% 55% at 50% 50%, var(--c) 0%, var(--c) 45%, color-mix(in srgb, var(--c) 45%, transparent) 70%, transparent 100%);
+    border-radius: 48% 52% 38% 62% / 60% 35% 65% 40%; }
+  .st-wc i:nth-of-type(1) { left: -25vw; transform: translateX(-120vw); }
+  .st-wc i:nth-of-type(2) { left: -25vw; transform: translateX(120vw); }
+  .st-wc i:nth-of-type(3) { display: none; }
+  .st-wc.is-on i:nth-of-type(1) { animation: wc-flow-l 1.6s cubic-bezier(.45,.05,.35,1) forwards; }
+  .st-wc.is-on i:nth-of-type(2) { animation: wc-flow-r 1.6s cubic-bezier(.45,.05,.35,1) forwards; }
+  @keyframes wc-paper { 0% { opacity: 0; } 35%, 58% { opacity: 1; } 100% { opacity: 0; } }
+  @keyframes wc-flow-l {
+    0% { transform: translateX(-125vw) translateY(-6vh) rotate(-6deg) scaleY(.8); }
+    25% { transform: translateX(-60vw) translateY(4vh) rotate(3deg) scaleY(1); }
+    50% { transform: translateX(-8vw) translateY(-3vh) rotate(-2deg) scaleY(1.1); }
+    75% { transform: translateX(55vw) translateY(5vh) rotate(4deg) scaleY(1); }
+    100% { transform: translateX(125vw) translateY(-4vh) rotate(-3deg) scaleY(.85); } }
+  @keyframes wc-flow-r {
+    0% { transform: translateX(125vw) translateY(6vh) rotate(6deg) scaleY(.8); }
+    25% { transform: translateX(60vw) translateY(-4vh) rotate(-3deg) scaleY(1); }
+    50% { transform: translateX(8vw) translateY(3vh) rotate(2deg) scaleY(1.1); }
+    75% { transform: translateX(-55vw) translateY(-5vh) rotate(-4deg) scaleY(1); }
+    100% { transform: translateX(-125vw) translateY(4vh) rotate(3deg) scaleY(.85); } }
+  .st-wc b { display: none; }
+  @media (prefers-reduced-motion: reduce) { .st-wc { display: none; } }
+</style>
+</head>
+<body>
+<!-- type: product (site-kind other). Bản v4: trang bìa ảnh màu nước sáng dần thành trắng, moments marquee-row, word-highlight,
+     photo-chapters của Taste Skill, cộng hiện dần khi cuộn, ảnh trôi chậm và màn chắn chuyển cảnh khi bấm menu (theo yêu cầu của khách) -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Đến nội dung</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>SHARETOOL</a>
+    <nav class="nav__links" aria-label="Chính">
+      <div class="nav__item"><a class="nav__link" href="#kho">Dụng cụ</a></div>
+      <div class="nav__item"><a class="nav__link" href="#combo">Combo</a></div>
+      <div class="nav__item"><a class="nav__link" href="#cach-thue">Cách thuê</a></div>
+      <div class="nav__item"><a class="nav__link" href="#phan-hoi">Phản hồi</a></div>
+      <div class="nav__item"><a class="nav__link" href="#hoi-dap">Hỏi đáp</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#dat-thue">Đặt thuê dụng cụ<span class="cart-n" data-cart-n hidden></span></a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Mở menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero st-hero" data-enter aria-labelledby="hero-h">
+    <div class="st-hero__bg" aria-hidden="true"><img src="img/hero.jpg" alt="" fetchpriority="high" data-parallax></div>
+    <div class="wrap"><div class="hero-text st-hero__text">
+      <p class="st-hero__name"><span class="mark" data-mark="stack" aria-hidden="true"></span>SHARETOOL</p>
+      <h1 id="hero-h">Thuê dụng cụ làm mô hình và vẽ kỹ thuật</h1>
+      <p class="st-hero__lead">Kho dụng cụ đa dạng, đầy đủ, giá cả phù hợp, đáp ứng mọi nhu cầu của các bạn sinh viên và người dùng trong lĩnh vực Kiến trúc, Xây dựng. Thuê lẻ hoặc theo combo, nhận hàng nhanh chóng, trả hàng tiện lợi.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="#kho">Xem kho dụng cụ</a></div>
+    </div></div>
+    <div class="st-hero__mq" aria-label="Các dụng cụ cho thuê"><div class="st-mq__track"><div class="st-mq__run"><span>Dao rọc</span><span>Tấm lót cắt</span><span>Thước thép</span><span>Súng bắn keo</span><span>Thước T</span><span>Ê-ke</span><span>Compa</span><span>Thước tỷ lệ</span><span>Bút kim</span><span>Thước cong</span><span>Đèn LED</span><span>Tripod</span></div><div class="st-mq__run" aria-hidden="true"><span>Dao rọc</span><span>Tấm lót cắt</span><span>Thước thép</span><span>Súng bắn keo</span><span>Thước T</span><span>Ê-ke</span><span>Compa</span><span>Thước tỷ lệ</span><span>Bút kim</span><span>Thước cong</span><span>Đèn LED</span><span>Tripod</span></div></div></div>
+  </section>
+
+  <section class="section" id="kho" style="--hm: 3" aria-labelledby="kho-h">
+    <div class="wrap">
+      <div class="section-head" data-rv>
+        <h2 id="kho-h">Kho dụng cụ đa dạng</h2>
+      </div>
+      <div class="grid grid--top" id="toolGroups"></div>
+    </div>
+  </section>
+
+  <section class="section" id="combo" style="--h: 2; --hm: 4" aria-labelledby="combo-h">
+    <div class="wrap">
+      <div class="section-head" data-rv>
+        <h2 id="combo-h">Nhiều combo giúp bạn tiết kiệm chi phí</h2>
+      </div>
+      <div class="grid" id="comboGrid"></div>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="phan-hoi" aria-labelledby="phan-hoi-h">
+    <div class="wrap">
+      <div class="section-head" data-rv>
+        <h2 id="phan-hoi-h">Sinh viên nói gì về SHARETOOL</h2>
+        <p class="fb-note">Phản hồi minh hoạ cho bản demo của dự án.</p>
+      </div>
+    </div>
+    <div class="fb-rail" data-rv="zoom"><div class="fb-track"><figure class="fb"><blockquote>“Tuần nộp mô hình đầu tiên mình thuê combo cắt, dao được thay lưỡi mới nên cắt formex rất ngọt.”</blockquote><figcaption><span class="fb__av" aria-hidden="true">A</span><span><b>Minh Anh</b><small>Kiến trúc năm 1</small></span></figcaption></figure><figure class="fb"><blockquote>“Chỉ cần thước T với compa cho bài vẽ cuối kỳ, thuê một lượt là đủ, khỏi mua về để đó.”</blockquote><figcaption><span class="fb__av" aria-hidden="true">H</span><span><b>Quốc Huy</b><small>Cơ khí năm 2</small></span></figcaption></figure><figure class="fb"><blockquote>“Nhóm 4 người thuê chung combo trọn bộ, chia ra mỗi đứa chưa tới 10 nghìn.”</blockquote><figcaption><span class="fb__av" aria-hidden="true">V</span><span><b>Thảo Vy</b><small>Kiến trúc năm 2</small></span></figcaption></figure><figure class="fb"><blockquote>“Bộ bút kim đã thử mực sẵn, không bị tắc như bút mình mua lẻ ngoài tiệm.”</blockquote><figcaption><span class="fb__av" aria-hidden="true">B</span><span><b>Gia Bảo</b><small>Kiến trúc năm 3</small></span></figcaption></figure><figure class="fb"><blockquote>“Mượn đèn LED với tripod chụp mô hình nộp online, ảnh sáng đều hẳn.”</blockquote><figcaption><span class="fb__av" aria-hidden="true">H</span><span><b>Ngọc Hân</b><small>Mỹ thuật ứng dụng</small></span></figcaption></figure><figure class="fb"><blockquote>“Nhận đồ ngay dưới sảnh KTX, trả xong lấy lại cọc liền, không phải chạy đi đâu.”</blockquote><figcaption><span class="fb__av" aria-hidden="true">T</span><span><b>Đức Trí</b><small>Xây dựng năm 1</small></span></figcaption></figure><figure class="fb"><blockquote>“Súng keo nóng nhanh, có sẵn 2 thỏi keo. Đồ án xong trả lại, tủ đồ gọn hẳn.”</blockquote><figcaption><span class="fb__av" aria-hidden="true">L</span><span><b>Khánh Linh</b><small>Kiến trúc năm 1</small></span></figcaption></figure><figure class="fb" aria-hidden="true"><blockquote>“Tuần nộp mô hình đầu tiên mình thuê combo cắt, dao được thay lưỡi mới nên cắt formex rất ngọt.”</blockquote><figcaption><span class="fb__av" aria-hidden="true">A</span><span><b>Minh Anh</b><small>Kiến trúc năm 1</small></span></figcaption></figure><figure class="fb" aria-hidden="true"><blockquote>“Chỉ cần thước T với compa cho bài vẽ cuối kỳ, thuê một lượt là đủ, khỏi mua về để đó.”</blockquote><figcaption><span class="fb__av" aria-hidden="true">H</span><span><b>Quốc Huy</b><small>Cơ khí năm 2</small></span></figcaption></figure><figure class="fb" aria-hidden="true"><blockquote>“Nhóm 4 người thuê chung combo trọn bộ, chia ra mỗi đứa chưa tới 10 nghìn.”</blockquote><figcaption><span class="fb__av" aria-hidden="true">V</span><span><b>Thảo Vy</b><small>Kiến trúc năm 2</small></span></figcaption></figure><figure class="fb" aria-hidden="true"><blockquote>“Bộ bút kim đã thử mực sẵn, không bị tắc như bút mình mua lẻ ngoài tiệm.”</blockquote><figcaption><span class="fb__av" aria-hidden="true">B</span><span><b>Gia Bảo</b><small>Kiến trúc năm 3</small></span></figcaption></figure><figure class="fb" aria-hidden="true"><blockquote>“Mượn đèn LED với tripod chụp mô hình nộp online, ảnh sáng đều hẳn.”</blockquote><figcaption><span class="fb__av" aria-hidden="true">H</span><span><b>Ngọc Hân</b><small>Mỹ thuật ứng dụng</small></span></figcaption></figure><figure class="fb" aria-hidden="true"><blockquote>“Nhận đồ ngay dưới sảnh KTX, trả xong lấy lại cọc liền, không phải chạy đi đâu.”</blockquote><figcaption><span class="fb__av" aria-hidden="true">T</span><span><b>Đức Trí</b><small>Xây dựng năm 1</small></span></figcaption></figure><figure class="fb" aria-hidden="true"><blockquote>“Súng keo nóng nhanh, có sẵn 2 thỏi keo. Đồ án xong trả lại, tủ đồ gọn hẳn.”</blockquote><figcaption><span class="fb__av" aria-hidden="true">L</span><span><b>Khánh Linh</b><small>Kiến trúc năm 1</small></span></figcaption></figure></div></div>
+  </section>
+
+  <section class="section" id="cach-thue" data-moment="photo-chapters" aria-labelledby="cach-thue-h">
+    <div class="wrap mo-ph">
+      <div class="mo-ph__head"><h2 id="cach-thue-h">Thuê dụng cụ trong bốn bước</h2><p>Đặt trước 15:00 thì thường nhận được đồ ngay trong ngày.</p></div>
+      <ol class="mo-ph__list">
+        <li class="mo-ph__ch"><figure class="mo-ph__pic"><img src="img/step-1.jpg" alt="Bàn làm mô hình với dao rọc, thước thép, súng keo, vẽ màu nước" width="640" height="796" loading="lazy"></figure><h3>Chọn món lẻ hoặc combo</h3><p>Thêm vào đơn thuê. Số còn trong kho cập nhật theo từng món, hết là báo ngay.</p></li>
+        <li class="mo-ph__ch"><figure class="mo-ph__pic"><img src="img/step-2.jpg" alt="Tay cầm điện thoại chọn dụng cụ, vẽ màu nước" width="640" height="796" loading="lazy"></figure><h3>Gửi đơn thuê</h3><p>Chọn số lượt, ngày nhận và điểm nhận. Trang tự tính tiền thuê và tiền cọc.</p></li>
+        <li class="mo-ph__ch"><figure class="mo-ph__pic"><img src="img/step-3.jpg" alt="Trao túi dụng cụ ở sảnh ký túc xá, vẽ màu nước" width="640" height="796" loading="lazy"></figure><h3>Nhận đồ ở sảnh ký túc xá</h3><p>Cộng tác viên nhắn Zalo hẹn giờ, giao đồ và nhận cọc tại điểm hẹn.</p></li>
+        <li class="mo-ph__ch"><figure class="mo-ph__pic"><img src="img/step-4.jpg" alt="Bộ dụng cụ xếp gọn trong hộp để trả, vẽ màu nước" width="640" height="796" loading="lazy"></figure><h3>Trả đồ, nhận lại tiền cọc</h3><p>Hết lượt thì trả ở điểm hẹn. Kiểm tra nhanh rồi hoàn cọc ngay.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="dat-thue" style="--hm: 2" aria-labelledby="dat-thue-h">
+    <div class="wrap">
+      <div class="section-head" data-rv>
+        <h2 id="dat-thue-h">Đơn thuê. <span class="muted">Trả tiền khi nhận đồ.</span></h2>
+      </div>
+      <div class="grid grid--top">
+        <form class="form span-6" id="bookForm" action="mailto:don@sharetool.example" method="post" enctype="text/plain" data-fix="Còn {n} ô cần sửa." novalidate data-rv="left">
+          <div class="field"><label for="f-turns">Số lượt</label>
+            <select id="f-turns" name="turns" required></select></div>
+          <div class="field"><label for="f-from">Ngày nhận</label>
+            <input id="f-from" name="from" type="date" required aria-describedby="f-from-err">
+            <p class="field__error" id="f-from-err" hidden>Chọn ngày nhận từ hôm nay trở đi.</p></div>
+          <div class="field field--full"><label for="f-place">Điểm nhận và trả</label>
+            <select id="f-place" name="place" required aria-describedby="f-place-err"><option value="">Chọn điểm nhận</option></select>
+            <p class="field__error" id="f-place-err" hidden>Chọn nơi bạn muốn nhận đồ.</p></div>
+          <div class="field"><label for="f-name">Họ và tên</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="f-name-err">
+            <p class="field__error" id="f-name-err" hidden>Viết họ và tên người nhận đồ.</p></div>
+          <div class="field"><label for="f-zalo">Số Zalo</label>
+            <input id="f-zalo" name="zalo" type="tel" inputmode="numeric" autocomplete="tel" required pattern="0[0-9]{9}" aria-describedby="f-zalo-err">
+            <p class="field__error" id="f-zalo-err" hidden>Viết số Zalo gồm 10 chữ số, bắt đầu bằng 0.</p></div>
+          <div class="btn-row"><button class="btn btn--primary" type="submit">Gửi đơn thuê</button></div>
+          <p class="form__status" role="status" data-form-status></p>
+          <p class="t-small muted">SHARETOOL nhắn Zalo xác nhận trong vòng 2 giờ. Cần gấp thì <a class="link" href="https://zaloapp.com/qr/p/1ossrv585rp6g" data-zalo target="_blank" rel="noopener">nhắn Zalo ngay</a>.</p>
+        </form>
+        <div class="order span-6 start-7" aria-live="polite" data-rv="right" style="--rv-d:.12s">
+          <ul class="order__lines" id="orderLines"></ul>
+          <dl class="order__sum" id="orderSum"></dl>
+          <ul class="rows rows--spec">
+            <li><span class="rows__name">Giá thuê</span><span class="rows__value" data-assumed>Từ 10.000đ một lượt 3 ngày, món chính 12.000đ đến 20.000đ một ngày</span></li>
+            <li><span class="rows__name">Tiền cọc</span><span class="rows__value" data-assumed>50.000đ đến 150.000đ một món</span></li>
+            <li><span class="rows__name">Trả trễ</span><span class="rows__value" data-assumed>thêm giá 1 ngày cho mỗi ngày trễ</span></li>
+            <li><span class="rows__name">Đồ dính keo, bẩn nhiều</span><span class="rows__value" data-assumed>phí vệ sinh 5.000đ một món</span></li>
+            <li><span class="rows__name">Giao tận phòng</span><span class="rows__value" data-assumed>10.000đ một đơn</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--faq" id="hoi-dap" style="--hm: 2" aria-labelledby="hoi-dap-h">
+    <div class="wrap">
+      <div class="section-head" data-rv>
+        <h2 id="hoi-dap-h">Câu hỏi về gia hạn và trả đồ</h2>
+        <p>Câu khác thì <a class="link" href="https://zaloapp.com/qr/p/1ossrv585rp6g" data-zalo target="_blank" rel="noopener">nhắn Zalo cho SHARETOOL</a>.</p>
+      </div>
+      <div class="grid grid--top fill">
+        <div class="faq span-6" data-rv="left">
+          <div class="faq__item"><h3>Muốn thuê thêm ngày thì sao?</h3><p>Nhắn Zalo trước hạn trả một ngày. Nếu chưa có ai đặt món đó, bạn gia hạn thêm lượt với giá như cũ.</p></div>
+          <div class="faq__item"><h3>Làm hỏng hoặc mất dụng cụ thì sao?</h3><p>Lưỡi dao cùn, thước trầy nhẹ thì không tính. Gãy hoặc mất thì trừ vào cọc theo mức đã thỏa thuận khi nhận.</p></div>
+          <div class="faq__item"><h3>Không ở ký túc xá thì nhận ở đâu?</h3><p>Chọn giao tận phòng trong đơn thuê, cộng tác viên mang đồ tới phòng trọ của bạn.</p></div>
+          <div class="faq__item"><h3>Trả tiền bằng cách nào?</h3><p>Tiền mặt hoặc chuyển khoản lúc nhận đồ. Gửi đơn không cần trả trước.</p></div>
+        </div>
+        <div class="frame frame--photo frame--fill span-6 start-7" data-rv="clip" style="--rv-d:.12s"><img class="frame__img" src="img/pho.svg" alt="Góc phố nhà ống vẽ màu nước" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<dialog class="pic-view" id="picView" aria-label="Ảnh dụng cụ"><figure><img src="" alt=""><figcaption><span></span><button type="button" data-close-pic>Đóng</button></figcaption></figure></dialog>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Đặt thuê dụng cụ</h2>
+        <p>Món lẻ từ 10.000đ một lượt 3 ngày, combo từ 27.000đ một lượt, mỗi lượt thuê 3 ngày. SHARETOOL nhắn Zalo xác nhận trong vòng 2 giờ.</p>
+      </div>
+      <a class="btn btn--primary btn--xl" href="#dat-thue">Đặt thuê dụng cụ</a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-3 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>SHARETOOL</a>
+          <p class="footer__lede">Cho sinh viên Kiến trúc và Kỹ thuật thuê dụng cụ làm mô hình ở TP.HCM.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Dụng cụ</h3><ul><li><a href="#kho">Kho dụng cụ</a></li><li><a href="#combo">Combo</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Thuê</h3><ul><li><a href="#cach-thue">Cách thuê</a></li><li><a href="#hoi-dap">Hỏi đáp</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>SHARETOOL</h3><ul><li><a href="https://zaloapp.com/qr/p/1ossrv585rp6g" data-zalo target="_blank" rel="noopener">Zalo</a></li><li><a href="quan-tri.html">Quản trị</a></li></ul></div>
+        <div class="span-3 footer__col footer__qr"><h3>Nhắn Zalo</h3><a href="https://zaloapp.com/qr/p/1ossrv585rp6g" data-zalo target="_blank" rel="noopener" aria-label="Mở Zalo của SHARETOOL"><img src="img/zalo-qr.png" alt="Mã QR Zalo của SHARETOOL" width="120" height="120" loading="lazy"></a><p>Quét mã hoặc bấm vào mã để mở Zalo.</p></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 SHARETOOL, dự án môn Khởi nghiệp và Đổi mới sáng tạo, ĐH Bách khoa TP.HCM</span>
+        <span>Ảnh minh hoạ tạo bằng AI</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Thao tác nhanh">
+  <a class="btn btn--primary" href="#dat-thue">Đặt thuê dụng cụ</a>
+</nav>
+
+<script src="app.js"></script>
+<div class="st-wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+<div class="st-iris" aria-hidden="true"><b></b></div>
+<div class="st-slice" aria-hidden="true"><b></b></div>
+<div class="st-curtain" aria-hidden="true"><b></b></div>
+<div class="st-wc" aria-hidden="true"><span class="st-wc__paper"></span><i></i><i></i><i></i><b></b></div>
+<script src="site.js"></script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
